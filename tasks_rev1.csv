@@ -196,3 +196,8 @@ ARCT Hennes Bay,TSF sample design for Movies team,1,Others,King,17-Nov-26,17-Nov
 HRMI Hog Ranch Dist,HRMI dataset and file conversion to DXFs,1,Others,King,18-Nov-26,18-Nov-26,0,Completed,HRMI vulcan and other file types conversion to DXF,47,Data quality and coordinate reference system,11,2026
 HRMI Hog Ranch Dist,Pit optimization runs for Hog Ranch Bells,1,Optimization,Glen,20-Nov-26,22-Nov-26,2,Completed,"Pit optimization re-runs for HRMI Bells as per email of Steve dated Nov 20, 2026",47,Inputs and assumptions,11,2026
 HRMI Hog Ranch Dist,Pit optimization runs for Hog Ranch Krista,1,Optimization,Glen,20-Nov-26,22-Nov-26,2,Completed,"Pit optimization re-runs for HRMI Krista as per email of Steve dated Nov 20, 2026",47,Inputs and assumptions,11,2026
+Internal,Pit shell designer application (R&D),1,Others,"Glen, King",23-Nov-26,29-Nov-26,6,In progress,Creating pit shell designer as one of the R&D initiatives,48,Inputs and assumptions,11,2026
+HRMI Hog Ranch Dist,Pit optimization runs for Hog Ranch Bells & Krista,1,Optimization,King,23-Nov-26,27-Nov-26,4,In progress,Validating optimization runs,48,Inputs and assumptions,11,2026
+Internal,Underground stope optimizer application (R&D),1,Others,Glen,24-Nov-26,29-Nov-26,5,In progress,Creating underground stope optimizer as one of the R&D initiatives,48,Inputs and assumptions,11,2026
+Internal,TSF designer application (R&D),1,Others,Glen,25-Nov-26,27-Nov-26,2,In progress,Creating TSF designer app as one of the R&D initiatives,48,Inputs and assumptions,11,2026
+ARCT Hennes Bay,Stope optimization for ARCT Hennes Bay Dengelvik,1,Optimization,Glen,27-Nov-26,29-Nov-26,2,In progress,Generating stope shells for underground design,48,Inputs and assumptions,11,2026
