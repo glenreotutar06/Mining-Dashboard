@@ -209,3 +209,9 @@ Internal,Open pit drill & blast application (R&D),2,Others,King,30-Nov-26,4-Dec-
 Internal,Pit shell designer application (R&D),1,Others,Glen,1-Dec-26,4-Dec-26,3,Completed,Creating pit shell designer as one of the R&D initiatives,49,Inputs and assumptions,12,2026
 Internal,Underground stope optimizer application (R&D),1,Others,Glen,1-Dec-26,4-Dec-26,3,In progress,Creating underground stope optimizer as one of the R&D initiatives,49,Inputs and assumptions,12,2026
 Internal,TSF designer application (R&D),1,Others,Glen,1-Dec-26,4-Dec-26,3,Completed,Creating TSF designer app as one of the R&D initiatives,49,Inputs and assumptions,12,2026
+ARCT Hennes Bay,Stope optimization for ARCT Hennes Bay Dengelvik,1,Optimization,Glen,7-Dec-26,8-Dec-26,1,In progress,Generating stope shells for underground design,50,Inputs and assumptions,12,2026
+HRMI Hog Ranch Dist,Pit optimization runs for Hog Ranch Bells & Krista,1,Optimization,King,7-Dec-26,13-Dec-26,6,Completed,Validating optimization runs,50,Inputs and assumptions,12,2026
+Internal,Open pit drill & blast application (R&D),2,Others,King,7-Dec-26,13-Dec-26,6,In progress,Creating open pit drill and blast app as of the R&D initiatives,50,Inputs and assumptions,12,2026
+Internal,Underground stope optimizer application (R&D),1,Others,Glen,7-Dec-26,13-Dec-26,6,In progress,Creating underground stope optimizer as one of the R&D initiatives,50,Inputs and assumptions,12,2026
+ARCT Hennes Bay,Stope geometry reconciliation for ARCT Hennes Bay Dengelvik,1,Optimization,Glen,8-Dec-26,13-Dec-26,5,In progress,Stope geometry reconciliation by dip distribution and stope height distribution in Deswik,50,Inputs and assumptions,12,2026
+Internal,Web page development (R&D),2,Others,"Glen, King",9-Dec-26,13-Dec-26,4,Completed,Creating web page development as one of the R&D initiatives,50,Inputs and assumptions,12,2026
